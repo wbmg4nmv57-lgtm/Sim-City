@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Borgonovo</title>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+body{margin:0;position:fixed;inset:0;overflow:hidden;background:#10252e;color:#fff;font:600 14px ui-rounded,system-ui;user-select:none;-webkit-user-select:none}
+canvas{width:100%;height:100%;touch-action:none;display:block}
+header,nav{position:fixed;left:0;right:0;display:flex;gap:8px;align-items:center;padding:8px;background:#10252ecc;-webkit-backdrop-filter:blur(10px)}
+header{top:0;flex-wrap:wrap;padding-top:calc(8px + env(safe-area-inset-top))}
+nav{bottom:0;overflow-x:auto;white-space:nowrap;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+#info,#msg{width:100%}#msg{font-weight:400;color:#ffd966}
+button{font:inherit;color:#fff;background:#24495a;border:3px solid transparent;border-radius:12px;min-height:44px;padding:4px 10px;flex:none;touch-action:manipulation}
+button.on{border-color:#ffc933}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<header><div id="info"></div><button id="speed"></button><button id="tax"></button><button id="new">Nuova città</button><div id="msg">Costruisci una centrale, collega le strade, poi crea le zone.</div></header>
+<nav id="tools"></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous"></script>
+<script src="game.js"></script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js')</script>
+</body>
+</html>
