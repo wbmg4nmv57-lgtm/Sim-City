@@ -17,11 +17,14 @@ nav{bottom:0;overflow-x:auto;white-space:nowrap;padding-bottom:calc(8px + env(sa
 #info,#msg{width:100%}#msg{font-weight:400;color:#ffd966}
 button{font:inherit;color:#fff;background:#24495a;border:3px solid transparent;border-radius:12px;min-height:44px;padding:4px 10px;flex:none;touch-action:manipulation}
 button.on{border-color:#ffc933}
+#info{display:flex;flex-wrap:wrap;gap:4px}button.red{background:#a8322d}
+#sheet{position:fixed;left:8px;right:8px;bottom:calc(72px + env(safe-area-inset-bottom));max-height:52%;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;border-radius:16px;background:#10252ef2}#sheet[hidden]{display:none}#sheet div{grid-column:1/-1}progress{display:block;width:100%;accent-color:#ffc933}
 </style>
 </head>
 <body>
 <canvas id="c"></canvas>
 <header><div id="info"></div><button id="speed"></button><button id="tax"></button><button id="new">Nuova città</button><div id="msg">Costruisci una centrale, collega le strade, poi crea le zone.</div></header>
+<div id="sheet" hidden></div>
 <nav id="tools"></nav>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous"></script>
 <script src="game.js"></script>
